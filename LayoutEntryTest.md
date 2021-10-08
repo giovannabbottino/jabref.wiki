@@ -2,6 +2,14 @@ Este teste foi feito para a matéria de Testes de Software da Universidade de Br
 
 Segue a seguir a tabela de Cobertura de múltiplas condições.
 
+| D  | Condição | Situação para True  | Situação para False |
+|----|----------|---------------------|---------------------|
+| 1  |   |   |   |
+| 2  |   |   |   |
+| 3  |   |   |   |
+
+A seguir os casos de teste elaborados
+
 |Test Case| Input | Expected Output  |
 |---------|-------|------------------|
 | 1       |   |   | 
