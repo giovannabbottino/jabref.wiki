@@ -21,7 +21,7 @@ A seguir os casos de teste
 |---------|-------------------------------------|----------------------------------------------------------------------|
 | 1       | calls = ""                          | result.size() = 0                                                    | 
 | 2       | calls = "6"                         | result.size() = 0                                                    | 
-| 3       | calls = "_"                         | result.size() = 1 e result = [["_"]]                                 | 
+| 3       | calls = "_"                         | result.size() = 1 e result = \[\["_"\]\]                                 | 
 | 4       | calls = "(" ou "()" ou "((("        | result.size() = 0                                                    |
 | 5       | calls = '("")' ou '(")'             | result.size() = 0                                                    |
 | 6       | calls = '("\\")'                    | result.size() = 0                                                    |
